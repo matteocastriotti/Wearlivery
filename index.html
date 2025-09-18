@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wearlivery — Consegna moda in giornata a Torino</title>
+  <meta name="description" content="Ordina i capi dei negozi partner a Torino e ricevili oggi stesso nella fascia oraria che scegli.">
+  <style>
+    :root{
+      --bg:#0b0b0b; --fg:#ffffff; --muted:#bdbdbd; --brand:#25D366; --card:#121212; --accent:#ffd166;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.5}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .hero{padding:42px 0;text-align:center}
+    .badge{display:inline-block;background:#1b1b1b;border:1px solid #2a2a2a;padding:6px 10px;border-radius:999px;font-size:12px;color:var(--muted);}
+    h1{font-size:34px;margin:12px 0 8px}
+    .subtitle{color:var(--muted);max-width:720px;margin:0 auto 18px}
+    .cta{display:inline-block;background:var(--brand);color:#0a0a0a;font-weight:700;padding:14px 18px;border-radius:12px;margin-top:8px}
+    .grid{display:grid;gap:16px}
+    @media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}}
+    .section{padding:10px 0 26px}
+    .card{background:var(--card);border:1px solid #222;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+    .card img{width:100%;height:260px;object-fit:cover;background:#1a1a1a}
+    .card .body{padding:14px}
+    .card h3{font-size:18px;margin:0 0 6px}
+    .price{color:var(--accent);font-weight:700}
+    .row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;background:#1f1f1f;border:1px solid #2a2a2a;padding:10px 12px;border-radius:10px}
+    .btn.whatsapp{background:var(--brand);color:#0a0a0a;border:none;font-weight:700}
+    .muted{color:var(--muted)}
+    .twocol{display:grid;gap:16px}
+    @media(min-width:900px){.twocol{grid-template-columns:1fr 1fr}}
+    footer{padding:40px 0;color:var(--muted);text-align:center}
+    .partner-tag{font-size:12px;color:#cccccc;margin-bottom:6px}
+    .howto li{margin:8px 0}
+    .faq dt{font-weight:700;margin-top:12px}
+    .faq dd{margin:4px 0 12px;color:var(--muted)}
+    .brandline{display:flex;gap:10px;justify-content:center;align-items:center;margin:8px 0 0}
+    .brandchip{border:1px solid #2a2a2a;padding:6px 10px;border-radius:999px;color:#cfcfcf;font-size:12px}
+    .topbar{position:sticky;top:0;background:#0f0f0f;border-bottom:1px solid #1f1f1f;z-index:10}
+    .topbar .container{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 24px}
+    .logo{font-weight:800;letter-spacing:.5px}
+    .mini{font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div class="logo">Wearlivery</div>
+      <div class="mini">Torino · Consegna in giornata</div>
+      <a class="btn whatsapp" id="cta-top" href="#">Ordina su WhatsApp</a>
+    </div>
+  </div>
+
+  <header class="container hero">
+    <span class="badge">Torino • Consegna in giornata</span>
+    <h1>I tuoi capi preferiti, consegnati oggi 🚚👗👔</h1>
+    <p class="subtitle">Seleziona un prodotto dai nostri partner e ordina su WhatsApp: confermiamo disponibilità e consegniamo nella fascia oraria che scegli.</p>
+    <div class="brandline">
+      <span class="brandchip">Pinko • Via Lagrange</span>
+      <span class="brandchip">Zagangel • Via Mazzini (Uomo)</span>
+    </div>
+    <p style="margin-top:14px">
+      <a class="cta" id="cta-hero" href="#">Ordina ora su WhatsApp</a>
+    </p>
+  </header>
+
+  <main class="container">
+
+    <!-- Pinko -->
+    <section class="section">
+      <h2>Pinko · Selezione donna</h2>
+      <p class="muted">I 5 best-seller per testare il servizio. Prezzi indicativi — verifica in chat.</p>
+      <div class="grid">
+        <!-- Repeat product cards -->
+        <article class="card">
+          <img src="https://picsum.photos/seed/pinko-abito-1/800/800" alt="Abito midi elegante nero">
+          <div class="body">
+            <div class="partner-tag">Pinko</div>
+            <h3>Abito midi elegante nero</h3>
+            <div class="row"><span class="price">€250</span></div>
+            <p class="muted">Abito midi in tessuto fluido, scollo a V, cintura in vita.</p>
+            <div class="row">
+              <a class="btn" href="https://www.pinko.com/it-it" target="_blank" rel="noopener">Scheda prodotto</a>
+              <a class="btn whatsapp wa" data-wa="Vorrei ordinare: Abito midi elegante nero (Pinko) - €250">Ordina su WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/pinko-blazer-rosa/800/800" alt="Giacca blazer rosa">
+          <div class="body">
+            <div class="partner-tag">Pinko</div>
+            <h3>Giacca blazer rosa</h3>
+            <div class="row"><span class="price">€295</span></div>
+            <p class="muted">Blazer slim fit monopetto, tessuto misto lana.</p>
+            <div class="row">
+              <a class="btn" href="https://www.pinko.com/it-it" target="_blank" rel="noopener">Scheda prodotto</a>
+              <a class="btn whatsapp wa" data-wa="Vorrei ordinare: Giacca blazer rosa (Pinko) - €295">Ordina su WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/pinko-palazzo/800/800" alt="Pantaloni palazzo beige">
+          <div class="body">
+            <div class="partner-tag">Pinko</div>
+            <h3>Pantaloni palazzo beige</h3>
+            <div class="row"><span class="price">€220</span></div>
+            <p class="muted">Pantaloni palazzo vita alta, taglio fluido.</p>
+            <div class="row">
+              <a class="btn" href="https://www.pinko.com/it-it" target="_blank" rel="noopener">Scheda prodotto</a>
+              <a class="btn whatsapp wa" data-wa="Vorrei ordinare: Pantaloni palazzo beige (Pinko) - €220">Ordina su WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/pinko-love-bag/800/800" alt="Borsa Love Bag nera">
+          <div class="body">
+            <div class="partner-tag">Pinko</div>
+            <h3>Borsa Love Bag nera</h3>
+            <div class="row"><span class="price">€395</span></div>
+            <p class="muted">Iconica Love Bag in pelle, tracolla a catena.</p>
+            <div class="row">
+              <a class="btn" href="https://www.pinko.com/it-it" target="_blank" rel="noopener">Scheda prodotto</a>
+              <a class="btn whatsapp wa" data-wa="Vorrei ordinare: Borsa Love Bag nera (Pinko) - €395">Ordina su WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/pinko-camicia-seta/800/800" alt="Camicia bianca in seta">
+          <div class="body">
+            <div class="partner-tag">Pinko</div>
+            <h3>Camicia bianca in seta</h3>
+            <div class="row"><span class="price">€230</span></div>
+            <p class="muted">Camicia oversize in seta con bottoni.</p>
+            <div class="row">
+              <a class="btn" href="https://www.pinko.com/it-it" target="_blank" rel="noopener">Scheda prodotto</a>
+              <a class="btn whatsapp wa" data-wa="Vorrei ordinare: Camicia bianca in seta (Pinko) - €230">Ordina su WhatsApp</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Zagangel -->
+    <section class="section">
+      <h2>Zagangel · Selezione uomo</h2>
+      <p class="muted">I 5 best-seller uomo per provare il servizio. Prezzi indicativi — verifica in chat.</p>
+      <div class="grid">
+        <article class="card">
+          <img src="https://picsum.photos/seed/zag-jacket/800/800" alt="Giacca sartoriale blu navy">
+          <div class="body">
+            <div class="partner-tag">Zagangel</div>
+            <h3>Giacca sartoriale blu navy</h3>
+            <div class="row"><span class="price">€320</span></div>
+            <p class="muted">Giacca slim fit, due bottoni, tessuto lana.</p>
+            <div class="row">
+              <a class="btn" href="https://www.instagram.com/zagangel.torino/" target="_blank" rel="noopener">Post Instagram</a>
+              <a class="btn whatsapp wa" data-wa="Vorrei ordinare: Giacca sartoriale blu navy (Zagangel) - €320">Ordina su WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/zag-camicia/800/800" alt="Camicia bianca slim fit">
+          <div class="body">
+            <div class="partner-tag">Zagangel</div>
+            <h3>Camicia bianca slim fit</h3>
+            <div class="row"><span class="price">€110</span></div>
+            <p class="muted">Camicia cotone stretch, colletto classico.</p>
+            <div class="row">
+              <a class="btn" href="https://www.instagram.com/zagangel.torino/" target="_blank" rel="noopener">Post Instagram</a>
+              <a class="btn whatsapp wa" data-wa="Vorrei ordinare: Camicia bianca slim fit (Zagangel) - €110">Ordina su WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/zag-chino/800/800" alt="Pantaloni chino beige">
+          <div class="body">
+            <div class="partner-tag">Zagangel</div>
+            <h3>Pantaloni chino beige</h3>
+            <div class="row"><span class="price">€140</span></div>
+            <p class="muted">Pantaloni slim fit, tasche laterali.</p>
+            <div class="row">
+              <a class="btn" href="https://www.instagram.com/zagangel.torino/" target="_blank" rel="noopener">Post Instagram</a>
+              <a class="btn whatsapp wa" data-wa="Vorrei ordinare: Pantaloni chino beige (Zagangel) - €140">Ordina su WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/zag-sneakers/800/800" alt="Sneakers bianche in pelle">
+          <div class="body">
+            <div class="partner-tag">Zagangel</div>
+            <h3>Sneakers bianche in pelle</h3>
+            <div class="row"><span class="price">€180</span></div>
+            <p class="muted">Sneakers basse, fondo gomma, tomaia pelle.</p>
+            <div class="row">
+              <a class="btn" href="https://www.instagram.com/zagangel.torino/" target="_blank" rel="noopener">Post Instagram</a>
+              <a class="btn whatsapp wa" data-wa="Vorrei ordinare: Sneakers bianche in pelle (Zagangel) - €180">Ordina su WhatsApp</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/zag-maglione/800/800" alt="Maglione girocollo grigio">
+          <div class="body">
+            <div class="partner-tag">Zagangel</div>
+            <h3>Maglione girocollo grigio</h3>
+            <div class="row"><span class="price">€130</span></div>
+            <p class="muted">Lana merino, vestibilità regolare.</p>
+            <div class="row">
+              <a class="btn" href="https://www.instagram.com/zagangel.torino/" target="_blank" rel="noopener">Post Instagram</a>
+              <a class="btn whatsapp wa" data-wa="Vorrei ordinare: Maglione girocollo grigio (Zagangel) - €130">Ordina su WhatsApp</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- How it works + Delivery window -->
+    <section class="section twocol">
+      <div>
+        <h2>Come funziona</h2>
+        <ol class="howto">
+          <li>Scegli un prodotto dai partner.</li>
+          <li>Clicca su <strong>Ordina su WhatsApp</strong> e invia il messaggio precompilato.</li>
+          <li>Noi verifichiamo la disponibilità con lo store.</li>
+          <li>Confermiamo il prezzo e pianifichiamo la <strong>consegna in giornata</strong>.</li>
+        </ol>
+      </div>
+      <div>
+        <h2>Fasce orarie di consegna</h2>
+        <ul class="howto">
+          <li>Oggi: 12:00–14:00 • 16:00–18:00 • 18:00–20:00</li>
+          <li>Consegna standard: €5 (Torino città)</li>
+          <li>Pagamento: contanti/pos alla consegna</li>
+        </ul>
+        <p><a class="btn whatsapp wa" data-wa="Vorrei prenotare una consegna oggi">Prenota consegna su WhatsApp</a></p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <h2>FAQ</h2>
+      <dl class="faq">
+        <dt>I prezzi sono definitivi?</dt>
+        <dd>I prezzi mostrati sono indicativi. Confermiamo in chat il prezzo ufficiale dello store.</dd>
+        <dt>Come gestite taglie e resi?</dt>
+        <dd>Verifichiamo taglie in chat. I resi seguono la policy del negozio partner.</dd>
+        <dt>Posso ordinare capi non in vetrina?</dt>
+        <dd>Sì, scrivici su WhatsApp cosa cerchi e ti mandiamo proposte in pochi minuti.</dd>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Wearlivery — Servizio di consegna in collaborazione con i negozi partner.</p>
+      <p>Contatti: <a href="mailto:matteo.castriotti@gmail.com">matteo.castriotti@gmail.com</a> • Instagram: @wearlivery (esempio)</p>
+    </div>
+  </footer>
+
+  <script>
+    // Chiede una volta il numero WhatsApp e lo salva. Aggiorna tutti i bottoni .wa.
+    (function(){
+      function getPhone(){
+        try { return localStorage.getItem('wearlivery_phone'); } catch(e){ return null; }
+      }
+      function setPhone(p){
+        try { localStorage.setItem('wearlivery_phone', p); } catch(e){}
+      }
+      function valid(p){ return /^[0-9]{9,15}$/.test(p); } // es. 39340XXXXXXX
+      function ensurePhone(){
+        var p = getPhone();
+        if(!valid(p||"")){
+          p = prompt("Inserisci il tuo numero WhatsApp in formato internazionale (es. 39340XXXXXXX):") || "";
+          p = p.replace(/\D/g,"");
+          if(!valid(p)){
+            alert("Numero non valido. Riprova dal pulsante in alto a destra.");
+            return null;
+          }
+          setPhone(p);
+        }
+        return p;
+      }
+      function buildLink(text){
+        var p = getPhone();
+        if(!valid(p||"")){ return "#"; }
+        return "https://wa.me/" + p + "?text=" + encodeURIComponent(text);
+      }
+      // Prepara bottoni di pagina
+      function refreshButtons(){
+        var phone = getPhone();
+        var nodes = document.querySelectorAll(".wa");
+        nodes.forEach(function(a){
+          var msg = a.getAttribute("data-wa") || "Ciao, vorrei informazioni su Wearlivery";
+          a.setAttribute("href", buildLink(msg));
+          a.setAttribute("target","_blank");
+          a.setAttribute("rel","noopener");
+        });
+        // CTA generiche
+        var top = document.getElementById("cta-top");
+        var hero = document.getElementById("cta-hero");
+        if(top){ top.onclick = function(e){ e.preventDefault(); var p=ensurePhone(); if(p) refreshButtons(); }; }
+        if(hero){ hero.onclick = function(e){ e.preventDefault(); var p=ensurePhone(); if(p) refreshButtons(); }; }
+      }
+      // All'avvio
+      document.addEventListener("DOMContentLoaded", function(){
+        refreshButtons();
+      });
+    })();
+  </script>
+</body>
+</html>
